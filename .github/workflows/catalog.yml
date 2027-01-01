@@ -1,0 +1,125 @@
+name: Catalog
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      publish_only:
+        description: Publish the saved snapshot
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+
+permissions: {}
+concurrency:
+  group: catalog-production
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (vars.CATALOG_MODE == 'hourly' ||
+       (vars.CATALOG_MODE == 'snapshot' && github.event_name != 'schedule'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: una-sync
+      deployment: false
+    permissions:
+      contents: write
+    outputs:
+      state: ${{ steps.sync.outputs.state }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Load saved catalog or seed from the public catalog
+        run: |
+          if git ls-remote --exit-code --heads origin refs/heads/catalog-data >/dev/null; then
+            git fetch --no-tags --depth=1 origin refs/heads/catalog-data
+            git worktree add --detach state FETCH_HEAD
+          elif [[ $? == 2 ]]; then
+            git worktree add --orphan -b catalog-data state
+            node ops/restore-data.js
+            cp -R data state/data
+          else
+            echo "::error::Unable to check the catalog branch."
+            exit 1
+          fi
+      - name: Prepare a snapshot without signing in
+        if: github.event_name == 'push' || inputs.publish_only || vars.CATALOG_MODE == 'snapshot'
+        run: python3 -m ops.sync state/data next/data --publish-only
+      - name: Authorize renewal for this repository
+        id: updater
+        if: >-
+          github.event_name != 'push' && !inputs.publish_only &&
+          vars.CATALOG_MODE == 'hourly' && vars.UPDATER_APP_CLIENT_ID != ''
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3
+        with:
+          client-id: ${{ vars.UPDATER_APP_CLIENT_ID }}
+          private-key: ${{ secrets.UPDATER_APP_PRIVATE_KEY }}
+          permission-environments: write
+      - name: Update catalog
+        id: sync
+        if: github.event_name != 'push' && !inputs.publish_only && vars.CATALOG_MODE == 'hourly'
+        env:
+          UNA_DEVICE_ID: ${{ vars.UNA_DEVICE_ID }}
+          UNA_ACCESS_TOKEN: ${{ secrets.UNA_ACCESS_TOKEN }}
+          UNA_REFRESH_TOKEN: ${{ secrets.UNA_REFRESH_TOKEN }}
+          GH_TOKEN: ${{ steps.updater.outputs.token }}
+        run: |
+          flags=()
+          if [[ "$GITHUB_EVENT_NAME" == "schedule" ]]; then flags+=(--scheduled); fi
+          python3 -m ops.sync state/data next/data "${flags[@]}"
+      - name: Validate the release and assemble public files
+        run: python3 -m ops.publish next/data public
+      - name: Persist only sanitized catalog data
+        if: steps.sync.outcome == 'success'
+        run: |
+          git -C state --work-tree="$GITHUB_WORKSPACE/next" add -A -- data
+          if ! git -C state diff --cached --quiet; then
+            git -C state -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update catalog snapshot'
+            git push origin "$(git -C state rev-parse HEAD):refs/heads/catalog-data"
+          fi
+      - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        with:
+          path: public
+          retention-days: 1
+
+  deploy:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+
+  report:
+    needs: [prepare, deploy]
+    if: >-
+      always() && github.ref == 'refs/heads/main' &&
+      vars.CATALOG_MODE == 'hourly' && github.event_name != 'push' &&
+      !inputs.publish_only && needs.prepare.result != 'skipped'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    environment:
+      name: una-sync
+      deployment: false
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Report sync result and send optional webhook
+        env:
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+          SYNC_STATE: ${{ needs.prepare.outputs.state }}
+          DEPLOYED: ${{ needs.deploy.result }}
+        run: python3 -m ops.notify

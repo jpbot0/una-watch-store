@@ -1,0 +1,17 @@
+name: Offline checks
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Restore the public catalog for validation
+        run: node ops/restore-data.js
+      - name: Validate the catalog and public assets
+        run: python3 -m ops.publish data public

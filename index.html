@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1ebdf">
+  <meta name="description" content="Browse community apps, watch faces, activities, utilities and glances for UNA Watch.">
+  <title>Community app catalog for UNA Watch</title>
+  <link rel="icon" href="assets/community.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/chakra-petch-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    // Pick the palette before paint, even when browser storage is disabled.
+    (() => {
+      const system = matchMedia('(prefers-color-scheme: dark)')
+      let choice
+      try { choice = localStorage.getItem('una:theme') } catch {}
+      function apply() {
+        const dark = choice === 'dark' || (choice !== 'light' && system.matches)
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+        document.querySelector('meta[name="theme-color"]').content = dark ? '#172023' : '#f1ebdf'
+        const button = document.getElementById('theme')
+        if (!button) return
+        button.setAttribute('aria-pressed', String(dark))
+        button.title = dark ? 'Switch to light mode' : 'Switch to dark mode'
+      }
+      apply()
+      system.addEventListener('change', apply)
+      document.addEventListener('DOMContentLoaded', () => {
+        apply()
+        document.getElementById('theme').onclick = () => {
+          choice = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'
+          try { localStorage.setItem('una:theme', choice) } catch {}
+          apply()
+        }
+      })
+    })()
+  </script>
+  <link rel="stylesheet" href="store.css">
+  <script type="module" src="store.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <div class="brand">
+        <a href="./" class="brand-home" aria-label="Community catalog for UNA Watch">
+          <img src="assets/community.svg" width="40" height="40" alt="">
+          Community catalog
+        </a>
+        <div class="brand-line">
+          for UNA Watch
+          <a class="credit" href="https://github.com/jpbot0/una-watch-store" target="_blank" rel="noopener noreferrer"
+             aria-label="By jpbot0 — view the project on GitHub" title="View on GitHub">
+            <span>by <strong>jpbot0</strong></span>
+            <svg aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"/></svg>
+          </a>
+        </div>
+      </div>
+      <button id="saved" aria-pressed="false"><i data-icon="bookmark"></i><span class="saved-label">Saved</span><span id="badge" hidden></span></button>
+      <span class="slash" aria-hidden="true">/</span>
+      <button id="theme" aria-label="Dark mode" aria-pressed="false"><i data-icon="moon"></i><i data-icon="sun"></i></button>
+      <button id="help" aria-label="How to install" title="How to install"><i data-icon="help"></i><span>How to install</span></button>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <h1>App Store</h1>
+      <search>
+        <i data-icon="search"></i>
+        <input type="search" id="search" placeholder="Search apps or keywords" autocapitalize="off"
+               autocomplete="off" spellcheck="false" aria-label="Search by app, developer, category or keyword" aria-keyshortcuts="/">
+        <kbd aria-hidden="true">/</kbd>
+        <button id="clear" aria-label="Clear search" hidden><i data-icon="close"></i></button>
+      </search>
+    </div>
+    <div class="controls">
+      <div id="categories" role="group" aria-label="Filter by category"></div>
+      <div class="tools">
+        <div class="sort">
+          <button id="sort" aria-haspopup="true" aria-controls="sort-options" aria-expanded="false">
+            <i data-icon="sort"></i><span>Most downloaded</span><i data-icon="down"></i>
+          </button>
+          <div id="sort-options" role="group" aria-label="Sort by" hidden></div>
+        </div>
+        <div class="views" role="group" aria-label="Display">
+          <button data-view="grid" title="Grid view" aria-label="Grid view"><i data-icon="grid"></i></button>
+          <button data-view="list" title="List view" aria-label="List view"><i data-icon="list"></i></button>
+        </div>
+      </div>
+    </div>
+    <p id="sync-notice" role="status" hidden></p>
+    <div class="status" hidden>
+      <span id="matches"></span>
+      <button id="reset">Clear filters <i data-icon="close"></i></button>
+    </div>
+    <div aria-live="polite" class="sr" id="announce"></div>
+    <section id="apps" aria-label="Apps" aria-busy="true">
+      <p>Loading apps…</p>
+    </section>
+    <noscript>Enable JavaScript to search the catalog or <a href="data/apps.json">open the app data</a>.</noscript>
+  </main>
+  <footer class="wrap"><span>Independent catalog for <a href="https://unawatch.com/">UNA Watch</a></span>
+    <span id="updated" hidden>
+      <button type="button" aria-expanded="false" aria-controls="update-time"></button>
+      <time id="update-time" hidden></time>
+      <a href="#" hidden>Load newer catalog</a>
+    </span><a href="#" id="top">Back to top <i data-icon="up"></i></a>
+  </footer>
+  <dialog id="info" aria-labelledby="dialog-title">
+    <div class="dialog-tools">
+      <button id="share" title="Copy app link"><i data-icon="link"></i><span>Copy link</span></button>
+      <button id="close" autofocus aria-label="Close"><i data-icon="close"></i></button>
+    </div>
+    <div id="content"></div>
+  </dialog>
+  <dialog id="viewer" aria-label="App image">
+    <div class="viewer-tools">
+      <span aria-live="polite"></span>
+      <button id="dismiss" aria-label="Close image" autofocus><i data-icon="close"></i></button>
+    </div>
+    <div class="stage">
+      <button id="previous" aria-label="Previous image"><i data-icon="down"></i></button>
+      <img alt="" draggable="false">
+      <button id="next" aria-label="Next image"><i data-icon="down"></i></button>
+    </div>
+  </dialog>
+  <template id="instructions">
+    <div class="instructions">
+      <h2 id="dialog-title">How to install</h2>
+      <ol>
+        <li>Open the UNA Watch app on your phone and make sure your watch is connected.</li>
+        <li>Tap <strong>Store</strong>, then search for the app by name. Check the developer to confirm the match.</li>
+        <li>Open the listing and tap <strong>Install on watch</strong>. Keep your watch nearby until the transfer finishes.</li>
+      </ol>
+      <p>This catalog is for browsing. Your saved apps stay in this browser.</p>
+      <a href="https://unawatch.com/getstarted" target="_blank" rel="noopener">UNA setup guide <i data-icon="external"></i></a>
+    </div>
+  </template>
+</body>
+</html>

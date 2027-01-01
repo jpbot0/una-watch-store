@@ -1,0 +1,11 @@
+{
+  "name": "una-watch-store",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prestart": "node ops/restore-data.js",
+    "pretest": "node ops/restore-data.js",
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}
