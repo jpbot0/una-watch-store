@@ -1,5 +1,5 @@
 {
-  "retrieved": "2027-01-01T02:04:15.359154+00:00",
+  "retrieved": "2027-01-01T17:49:24.954582+00:00",
   "data": [
     {
       "id": "C5C6E0A89E8388C5",
@@ -118,7 +118,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 15,
+      "downloadsCount": 19,
       "lastVersion": {
         "id": "0764525b-05d7-4e66-9ff0-60e77f1c8d6f",
         "version": "1.0.0",
@@ -268,7 +268,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 2,
+      "downloadsCount": 4,
       "lastVersion": {
         "id": "e9521838-1996-4907-aeaa-11eac9f05f86",
         "version": "1.0.0",
@@ -314,7 +314,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 0,
+      "downloadsCount": 1,
       "lastVersion": {
         "id": "35373b68-e8a3-4b3b-a03a-eba044d09613",
         "version": "1.0.0",
@@ -360,7 +360,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 0,
+      "downloadsCount": 1,
       "lastVersion": {
         "id": "5c139001-1ac9-45d1-9761-ba73f52ce4ad",
         "version": "1.0.0",
@@ -406,7 +406,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 0,
+      "downloadsCount": 1,
       "lastVersion": {
         "id": "dea72add-5e52-412b-ad59-45aa4ccc831d",
         "version": "1.0.1",
@@ -516,7 +516,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 12,
+      "downloadsCount": 15,
       "lastVersion": {
         "id": "6d6a8002-91db-4e5e-988b-808846af70a2",
         "version": "1.0.0",
@@ -712,7 +712,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 0,
+      "downloadsCount": 1,
       "lastVersion": {
         "id": "863f3125-34f4-4303-b542-710e10352ad8",
         "version": "0.0.6",
@@ -978,7 +978,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 5,
+      "downloadsCount": 6,
       "lastVersion": {
         "id": "12b459a8-0c2b-43b3-a76c-4fd4d077b100",
         "version": "1.0.0",
@@ -1119,7 +1119,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 5,
+      "downloadsCount": 6,
       "lastVersion": {
         "id": "a811dcb7-edf5-431b-a4ef-362cd39b53f7",
         "version": "1.0.0",
@@ -2266,7 +2266,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 27,
+      "downloadsCount": 29,
       "lastVersion": {
         "id": "624d4c5c-3d9d-4aa7-948c-62afcea2462c",
         "version": "0.12.0",
@@ -2330,7 +2330,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 6,
-      "downloadsCount": 53,
+      "downloadsCount": 57,
       "lastVersion": {
         "id": "4dbb70ef-6485-4138-8782-108420863201",
         "version": "1.1.4",
@@ -2431,7 +2431,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 13,
+      "downloadsCount": 14,
       "lastVersion": {
         "id": "b99aae59-abe8-4e6c-b630-dae91d22e271",
         "version": "1.0.0",
@@ -2673,7 +2673,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 10,
+      "downloadsCount": 11,
       "lastVersion": {
         "id": "95f2b087-b29c-4bdc-97d0-d4b11dca4bd7",
         "version": "1.0.3",
@@ -2759,7 +2759,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 14,
+      "downloadsCount": 15,
       "lastVersion": {
         "id": "086f1473-ec9c-44f7-b4b5-5d85c74591ff",
         "version": "1.0.1",
@@ -2927,7 +2927,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 16,
+      "downloadsCount": 17,
       "lastVersion": {
         "id": "581d11bf-f94f-46e5-81d4-3d6603e44ce5",
         "version": "1.0.3",
@@ -3028,7 +3028,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 6,
+      "downloadsCount": 7,
       "lastVersion": {
         "id": "a16eac4b-3a8e-454d-a900-e1a8bb072226",
         "version": "0.3.7",
@@ -3175,7 +3175,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 2,
+      "downloadsCount": 3,
       "lastVersion": {
         "id": "1912011f-a718-412c-a95d-2e044e5341d8",
         "version": "1.2.0",
@@ -3923,7 +3923,7 @@
       "status": "published",
       "ratingAvg": 4,
       "reviewsCount": 1,
-      "downloadsCount": 33,
+      "downloadsCount": 34,
       "lastVersion": {
         "id": "52c643fd-d4b1-45ee-bfe0-92860db0d908",
         "version": "1.0.2",
@@ -4438,7 +4438,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 2,
-      "downloadsCount": 90,
+      "downloadsCount": 91,
       "lastVersion": {
         "id": "a836feda-be0e-4504-9045-b6d0f0cc60da",
         "version": "0.2.0",
@@ -4585,7 +4585,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 11,
+      "downloadsCount": 12,
       "lastVersion": {
         "id": "cfa0ff5b-0c3f-444e-9128-2e698b10b37e",
         "version": "1.1.0",
@@ -5522,7 +5522,7 @@
       "status": "published",
       "ratingAvg": 4.75,
       "reviewsCount": 4,
-      "downloadsCount": 53,
+      "downloadsCount": 54,
       "lastVersion": {
         "id": "eadb9bde-e077-4afa-80d7-4f4113bfcd48",
         "version": "1.0.1",
@@ -5708,7 +5708,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 55,
+      "downloadsCount": 56,
       "lastVersion": {
         "id": "110adc41-2c88-4d7d-9ac1-8180f8c577bb",
         "version": "1.0.0",
@@ -6029,7 +6029,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 2,
-      "downloadsCount": 46,
+      "downloadsCount": 47,
       "lastVersion": {
         "id": "6e420e6e-f6d0-41b3-b993-d9c7aa285796",
         "version": "1.0.0",
@@ -6304,7 +6304,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 16,
+      "downloadsCount": 17,
       "lastVersion": {
         "id": "a7355222-b318-4eb1-b692-3e2448fe85b0",
         "version": "1.0.0",
@@ -6636,7 +6636,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 5,
-      "downloadsCount": 57,
+      "downloadsCount": 58,
       "lastVersion": {
         "id": "cf4a8744-8208-48da-8353-15ed0e524200",
         "version": "0.3.0",
@@ -7128,8 +7128,8 @@
       "name": "HabitsTracker by RF",
       "description": "A streak calculator on your wrist: before you press, it shows what Done earns and what a Skip costs.\n\nA NUDGE AT THE RIGHT TIME\nWhen a habit is due, the watch buzzes, chimes and lights up with what to do now, in big letters. Under it, the price of each answer: \"Done: 13 days\" in amber, \"Skip: back to 0\" in red. No need to open the app first.\n\nDONE, SNOOZE OR SKIP\nL1 marks it done. R1 or R2 snoozes it for 5 minutes, up to 3 times; after that it skips itself. So the button you press without thinking only says \"not now\": Done is a choice. Skip needs a hold on L2, so it never happens by accident.\n\nYOUR STREAK, BIG\nOpen a habit to see its streak in big numbers, and the last 7 days as dots: green done, red missed, an amber ring for today. Press R1 when you've already done it: it won't remind you that day. Hold R2 to pause or resume its reminder.\n\nSTARS YOU KEEP\nStars come from your best streak, at 3, 7, 14, 21 and 30 days, so a missed day never takes one away. Then each star grows an orange border, one every 15 days, then a blue one, one every 30 days, and it keeps counting after that.\n\nYOUR DAY AT A GLANCE\nThe home screen lists your habits by time of day with each streak, what's done and what's paused, and how many of today's are done.\n\nSET UP ON YOUR PHONE\nType up to 5 habits in the app's settings in the UNA app: what to do, the time and the days. Nothing to type on four buttons.\n\nFEEDBACK\nFound a bug or have an idea? Tell me at https://github.com/ROunofF/una-apps/issues/new/choose (pick HabitsTracker in the form). My other apps are there too.",
       "status": "published",
-      "ratingAvg": 0,
-      "reviewsCount": 0,
+      "ratingAvg": 3,
+      "reviewsCount": 1,
       "downloadsCount": 15,
       "lastVersion": {
         "id": "c2c0d531-db45-4f52-8dc7-b442ebae6cb1",
@@ -8018,7 +8018,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 4,
-      "downloadsCount": 80,
+      "downloadsCount": 81,
       "lastVersion": {
         "id": "2b64be35-7b1f-417b-a6e0-a13f5c47a98b",
         "version": "1.2.0",
@@ -8455,7 +8455,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 2,
-      "downloadsCount": 148,
+      "downloadsCount": 149,
       "lastVersion": {
         "id": "635b2315-c0f5-47c3-b915-340e21e99938",
         "version": "0.3.0",
@@ -8495,7 +8495,7 @@
       "status": "published",
       "ratingAvg": 4.82,
       "reviewsCount": 11,
-      "downloadsCount": 277,
+      "downloadsCount": 280,
       "lastVersion": {
         "id": "14163680-0d34-43bd-80a9-6bf15cf7f1fe",
         "version": "0.5.0",
@@ -8786,7 +8786,7 @@
       "status": "published",
       "ratingAvg": 4,
       "reviewsCount": 2,
-      "downloadsCount": 92,
+      "downloadsCount": 93,
       "lastVersion": {
         "id": "cab5f84f-63e2-4223-b371-68ee48491a35",
         "version": "1.0.1",
@@ -9581,7 +9581,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 17,
+      "downloadsCount": 18,
       "lastVersion": {
         "id": "dfa3d356-86a1-4890-b8ab-71d534da439d",
         "version": "1.0.0",
@@ -9728,7 +9728,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 36,
+      "downloadsCount": 37,
       "lastVersion": {
         "id": "5dc37c76-c0ea-49d5-b5ad-6380987c10a2",
         "version": "1.0.2",
@@ -10957,7 +10957,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 15,
+      "downloadsCount": 16,
       "lastVersion": {
         "id": "216d0bc8-95a8-4fda-94b9-931cf8b3b18e",
         "version": "1.0.2",
@@ -11098,7 +11098,7 @@
       "status": "published",
       "ratingAvg": 4,
       "reviewsCount": 2,
-      "downloadsCount": 67,
+      "downloadsCount": 68,
       "lastVersion": {
         "id": "ee514562-8927-4a80-8584-c2e5026e01c7",
         "version": "1.0.4",
@@ -11855,7 +11855,7 @@
       "status": "published",
       "ratingAvg": 3.5,
       "reviewsCount": 4,
-      "downloadsCount": 65,
+      "downloadsCount": 66,
       "lastVersion": {
         "id": "c860d13e-505f-414c-a4b6-0c708c012bd3",
         "version": "1.1.2",
@@ -11913,7 +11913,7 @@
       "status": "published",
       "ratingAvg": 4.92,
       "reviewsCount": 12,
-      "downloadsCount": 184,
+      "downloadsCount": 185,
       "lastVersion": {
         "id": "e5a7f233-de9f-4ef2-b3b7-3585bda89b12",
         "version": "0.5.0",
@@ -12111,7 +12111,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 27,
+      "downloadsCount": 28,
       "lastVersion": {
         "id": "8935c605-4694-4e66-8125-53240845126b",
         "version": "0.2.3",
@@ -12908,7 +12908,7 @@
       "status": "published",
       "ratingAvg": 4.6,
       "reviewsCount": 5,
-      "downloadsCount": 141,
+      "downloadsCount": 142,
       "lastVersion": {
         "id": "1971cbc9-6424-4852-ad3e-38cb0f2641f3",
         "version": "0.4.1",
@@ -13380,7 +13380,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 3,
-      "downloadsCount": 131,
+      "downloadsCount": 133,
       "lastVersion": {
         "id": "29761e26-0eb4-4445-a858-b91926fc68f8",
         "version": "0.1.4",
@@ -13469,7 +13469,7 @@
       "status": "published",
       "ratingAvg": 4,
       "reviewsCount": 1,
-      "downloadsCount": 32,
+      "downloadsCount": 34,
       "lastVersion": {
         "id": "f02bccca-c0cd-4a15-b4e9-a6ced0c9ab8c",
         "version": "1.0.1",
