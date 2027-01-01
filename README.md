@@ -1,6 +1,7 @@
 # Community app catalog for UNA Watch
 
 *AI-Assisted
+
 A (basic) independent browser for the UNA Watch App Store. Currently, installation is only available in the UNA Watch mobile app.
 
 ## Browsing
