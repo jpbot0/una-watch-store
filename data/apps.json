@@ -1,6 +1,266 @@
 {
-  "retrieved": "2026-12-30T15:24:50.067410+00:00",
+  "retrieved": "2027-01-01T01:09:20.163096+00:00",
   "data": [
+    {
+      "id": "C5C6E0A89E8388C5",
+      "name": "SpaceLoc",
+      "description": "SpaceLoc intelligently switches your watch face based on where you are — office, home, or gym — giving you the right information at the right moment, without any manual switching.\n\nAt your desk, SpaceLoc surfaces your upcoming meetings and an analog clock. At home, it shows time, day, heart rate, and step count at a glance. At the gym, it activates a full workout monitor with a heart rate arc, HR zone indicator, session timer, and calorie burn — automatically, the moment you arrive.\n\nGPS-based zone detection uses a smart hysteresis algorithm: a 60-second dwell timer prevents false triggers, and a 150-metre exit boundary stops accidental zone drops. Your locations are configured once through the companion app. Hold the side button to override manually at any time.\n\nSpaceLoc turns a single device into three purpose-built tools — context-aware, always relevant, zero effort.",
+      "status": "published",
+      "ratingAvg": 0,
+      "reviewsCount": 0,
+      "downloadsCount": 0,
+      "lastVersion": {
+        "id": "454c377a-20c7-4251-8faf-3c1d93870852",
+        "version": "1.0.1",
+        "description": "",
+        "categories": [
+          {
+            "id": "utility"
+          }
+        ],
+        "icon": {
+          "id": "46abddef-5624-4f0e-8132-2eba0c4fc9da",
+          "fileId": "995090d6-c721-4b0c-a5f0-5c9446521b98--C5C6E0A89E8388C5-1.0.1-icon.png",
+          "publicUrl": "https://d1ae59zjveti90.cloudfront.net/995090d6-c721-4b0c-a5f0-5c9446521b98--C5C6E0A89E8388C5-1.0.1-icon.png",
+          "fileName": "C5C6E0A89E8388C5-1.0.1-icon.png",
+          "mimeType": "image/png"
+        },
+        "sizeBytes": 249508,
+        "uappSizeBytes": 249508
+      },
+      "developer": {
+        "id": "399ec6a3-ca54-4294-89e3-5ce14bd800cd",
+        "name": "kapil badwal"
+      },
+      "previewImages": [
+        {
+          "file": "e0ca1ff91be76a02bb5cf737a5adeca0ab5b2a105bfc51d90ad8052f72d0fdc9.png"
+        },
+        {
+          "file": "549304dd923e0e5adabbdf50ec5c2b5d38f5677e9de3b51dbce6b284d85b15f6.png"
+        },
+        {
+          "file": "ff7e4f51148d5a1affbab707ff48ebd63b766b52ba764c4363fbeff570dfcbb5.png"
+        },
+        {
+          "file": "26b7b1dabda5a98e428ede016d56704f4002f90ab2bf1e405c73d74b5d19cb0f.png"
+        }
+      ]
+    },
+    {
+      "id": "B6A9CA94B80CF1E6",
+      "name": "Waymark",
+      "description": "Your daily steps walk you along a real long trail. Your watch shows the time on top of the place you have reached, with its own hills and its own sun, how many steps it is to the next one, and what you did today. Five walks, 105 places. The first one starts in Milngavie, just outside Glasgow. No time to walk? Hold a left button on the first screen and see three days in about a minute. Map data © OpenStreetMap contributors, ODbL. Code and tables: https://github.com/cyberhooman/waymark",
+      "status": "published",
+      "ratingAvg": 0,
+      "reviewsCount": 0,
+      "downloadsCount": 0,
+      "lastVersion": {
+        "id": "0e7b1f0f-076a-4972-a772-4bfeea50f38b",
+        "version": "1.0.0",
+        "description": "First version.",
+        "categories": [
+          {
+            "id": "utility"
+          }
+        ],
+        "icon": {
+          "id": "4344df2a-1da6-47f6-a001-731e1247a762",
+          "fileId": "fe38dc6c-c771-41f8-b501-6a41bc3edd0e--B6A9CA94B80CF1E6-1.0.0-icon.png",
+          "publicUrl": "https://d1ae59zjveti90.cloudfront.net/fe38dc6c-c771-41f8-b501-6a41bc3edd0e--B6A9CA94B80CF1E6-1.0.0-icon.png",
+          "fileName": "B6A9CA94B80CF1E6-1.0.0-icon.png",
+          "mimeType": "image/png"
+        },
+        "sizeBytes": 331916,
+        "uappSizeBytes": 331916
+      },
+      "developer": {
+        "id": "8b9c07fd-7fe4-4dbb-b830-035672d7c46b",
+        "name": "MUH AIDYL FADLY B"
+      },
+      "previewImages": [
+        {
+          "file": "d0a4f01a7b7c27a55f1976100b610cac0c0ebd2858f9d6eca763ece1ac7e69f5.png"
+        },
+        {
+          "file": "cf5707803eca05dab44fb2875b3d21df9c068d4154f1c747175d16b791cca228.png"
+        },
+        {
+          "file": "ebcda6dc18fe256c079f2d16ad891e0e834ed81890d8d54cb50238de554e9e21.png"
+        },
+        {
+          "file": "e142867408eefcb6f7f8186e4bc72997d49d2cc749147b36fd690d32e78cdb92.png"
+        },
+        {
+          "file": "b4b5ac244c9a3d68bb89aaae8ce7ea21b85e24ba2bda97fd75a42c99979941ba.png"
+        },
+        {
+          "file": "f8352a65229db783c486a7db534b624a312213d1a023c85a7bec0bb5a078ce87.png"
+        },
+        {
+          "file": "1d1d63deee830de216c448f5b8f810741399b8b70786e7129fd79320fb35f04b.png"
+        },
+        {
+          "file": "817352723d3b649977dac0c9df42f693fc596a9fd260cd0fb6fef7dd2c62d626.png"
+        },
+        {
+          "file": "3e16258949b5654847de4d2d0a0e4a8c87092e569aff7a54b2f04b28ffe9c59f.png"
+        },
+        {
+          "file": "9f77b74555223726892da01b4b9a21664e826c2b21c9efad6c96a7f443412815.png"
+        }
+      ]
+    },
+    {
+      "id": "71B5175E42F5191A",
+      "name": "Chrono84",
+      "description": "Builds a retro digital watch face",
+      "status": "published",
+      "ratingAvg": 5,
+      "reviewsCount": 1,
+      "downloadsCount": 15,
+      "lastVersion": {
+        "id": "0764525b-05d7-4e66-9ff0-60e77f1c8d6f",
+        "version": "1.0.0",
+        "description": "First version of the watchface",
+        "categories": [
+          {
+            "id": "clockface"
+          }
+        ],
+        "icon": {
+          "id": "02ed850b-e0f2-45e6-965b-b4b6a83eb281",
+          "fileId": "ca375fed-2191-4d55-b194-a388df2f102b--71B5175E42F5191A-1.0.0-icon.png",
+          "publicUrl": "https://d1ae59zjveti90.cloudfront.net/ca375fed-2191-4d55-b194-a388df2f102b--71B5175E42F5191A-1.0.0-icon.png",
+          "fileName": "71B5175E42F5191A-1.0.0-icon.png",
+          "mimeType": "image/png"
+        },
+        "sizeBytes": 189840,
+        "uappSizeBytes": 189840
+      },
+      "developer": {
+        "id": "32e991c4-65b2-4571-8ba3-ea97e5358a0c",
+        "name": "Garrett_Labs"
+      },
+      "previewImages": [
+        {
+          "file": "3b1273d5d20bbba1f1cf270888a20b1768c63558d7d61a1d94edbd46e29d5c35.png"
+        },
+        {
+          "file": "bb62661c6b9018b7a9a2d4568bb8632f82a953725d339db9521f1cded4b538ff.png"
+        },
+        {
+          "file": "c1d907001f781426f9ec2cd2337f94586e2465d56201c9417f0f23be94b1f690.png"
+        },
+        {
+          "file": "1201d503e74e46aea68feff1320f59b089283183cad5fe016dfa78b36c46749e.png"
+        }
+      ]
+    },
+    {
+      "id": "257047B1A24262CD",
+      "name": "Waymark Face",
+      "description": "A watch face that walks a real long trail with your steps. The time stands on top of the place you have reached, with its own hills and its own sun, and it says how many steps it is to the next one and what you did today. If it is night over there, it is night on your wrist. It works alone. With the Waymark app it shows the walk you picked there. Map data © OpenStreetMap contributors, ODbL. Code and tables: https://github.com/cyberhooman/waymark",
+      "status": "published",
+      "ratingAvg": 0,
+      "reviewsCount": 0,
+      "downloadsCount": 0,
+      "lastVersion": {
+        "id": "f745801b-767f-49a8-abd3-b366d34de418",
+        "version": "1.0.0",
+        "description": "First version.",
+        "categories": [
+          {
+            "id": "clockface"
+          }
+        ],
+        "icon": {
+          "id": "d867c197-b5e1-4e9c-9ffa-352573b28cc3",
+          "fileId": "fe38dc6c-c771-41f8-b501-6a41bc3edd0e--257047B1A24262CD-1.0.0-icon.png",
+          "publicUrl": "https://d1ae59zjveti90.cloudfront.net/fe38dc6c-c771-41f8-b501-6a41bc3edd0e--257047B1A24262CD-1.0.0-icon.png",
+          "fileName": "257047B1A24262CD-1.0.0-icon.png",
+          "mimeType": "image/png"
+        },
+        "sizeBytes": 150940,
+        "uappSizeBytes": 150940
+      },
+      "developer": {
+        "id": "8b9c07fd-7fe4-4dbb-b830-035672d7c46b",
+        "name": "MUH AIDYL FADLY B"
+      },
+      "previewImages": [
+        {
+          "file": "16ecf2b85962b16203cfdf1bb8ffbfcb827be6e2e2d72f5b06f425594e06a38d.png"
+        },
+        {
+          "file": "55587627120b8c9adfe4378a6955c8aee851fd1f030f9e5e2588db2da61fe8cf.png"
+        },
+        {
+          "file": "d7e6e815d8b5ed0001dd2be128c28d2bd071b6edc7d979a9b2b349af34799cbe.png"
+        },
+        {
+          "file": "01a3ec4e8d18f014b679f0339b11260c7f50d9209a37025c06cd0853119f4f19.png"
+        },
+        {
+          "file": "d7cd6ed73d1eb936b7f0b85a3bc69ca233a4d7cdec02be4a797bd3639fc9bc44.png"
+        },
+        {
+          "file": "355e684efa079a530e71c12f8968521b852f3072f7f8bb2641997aa234a89790.png"
+        }
+      ]
+    },
+    {
+      "id": "94F20590A1BD1729",
+      "name": "Walk It In",
+      "description": "Can you still walk home on time? Set a return deadline and head out. Walk It In learns your walking and running pace, tracks your GPS trail, and alerts you when to turn back. Running late? See how far to run before you can walk the rest.",
+      "status": "published",
+      "ratingAvg": 0,
+      "reviewsCount": 0,
+      "downloadsCount": 0,
+      "lastVersion": {
+        "id": "68067907-f597-446d-ba6b-985442c40868",
+        "version": "1.0.0",
+        "description": "Initial release featuring live walking and running arrival estimates, adaptive pace learning, GPS trail tracking, turn-back alerts, run-to-walk guidance, weekly streaks and an interactive demo.",
+        "categories": [
+          {
+            "id": "activity"
+          }
+        ],
+        "icon": {
+          "id": "aaab3802-9768-4382-a7c5-c44712e564f9",
+          "fileId": "9dc0bd3f-b72c-4ab9-80ab-df183a02a3d2--94F20590A1BD1729-1.0.0-icon.png",
+          "publicUrl": "https://d1ae59zjveti90.cloudfront.net/9dc0bd3f-b72c-4ab9-80ab-df183a02a3d2--94F20590A1BD1729-1.0.0-icon.png",
+          "fileName": "94F20590A1BD1729-1.0.0-icon.png",
+          "mimeType": "image/png"
+        },
+        "sizeBytes": 268636,
+        "uappSizeBytes": 268636
+      },
+      "developer": {
+        "id": "ca1d272a-2b5b-42df-b0b3-83d41783d52b",
+        "name": "sanc117"
+      },
+      "previewImages": [
+        {
+          "file": "83f4abaf908af94f03c0b8ddec813966582fcb008c454260d9d5ac7179d38988.png"
+        },
+        {
+          "file": "db9756a7492056571b84d203c0d8cb36edf46c88c5558c03aea7bd6221d0ca17.png"
+        },
+        {
+          "file": "68840243ec6f180499a4c05b27911a1ef24983987b8047a5baa826006d06eeb5.png"
+        },
+        {
+          "file": "fe9c2ab359c63364ac0f7deb3c4112d9fb49016e7edde014eddb54ff443b8ae2.png"
+        },
+        {
+          "file": "1f143cc9f8e6be613f515625c0fed9804ba7aa7a69bda443ba627b473a747194.png"
+        },
+        {
+          "file": "ac71da651c7d0ec4a0ad3c2d3578054844e8d898789e79a60527075f3b45fe45.png"
+        }
+      ]
+    },
     {
       "id": "CA5A34478726F3FA",
       "name": "Sonar",
@@ -8,7 +268,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 1,
+      "downloadsCount": 2,
       "lastVersion": {
         "id": "e9521838-1996-4907-aeaa-11eac9f05f86",
         "version": "1.0.0",
@@ -210,7 +470,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 3,
+      "downloadsCount": 5,
       "lastVersion": {
         "id": "5e3f2da2-7401-4e49-8c38-1b847d8837af",
         "version": "1.0.0",
@@ -256,7 +516,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 5,
+      "downloadsCount": 11,
       "lastVersion": {
         "id": "6d6a8002-91db-4e5e-988b-808846af70a2",
         "version": "1.0.0",
@@ -348,25 +608,25 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 2,
+      "downloadsCount": 5,
       "lastVersion": {
-        "id": "214734d9-c749-41d3-b951-8260cb4017ab",
-        "version": "0.2.4",
-        "description": "- adds a Run Type and Profile selector right after Start for Road, Trail, Track, and Treadmill (GPS off). It also adds a Climb View with a grade-colored elevation profile for synced routes, plus configurable Fuel and Drink interval reminders with sound, haptics, and an auto-dismiss banner during runs.",
+        "id": "9d332f1e-cb08-4038-8337-5a2b131c9c2b",
+        "version": "0.2.6",
+        "description": "- Adds live indoor distance, pace, workout gauge, and pace alert support for Treadmill and Indoor Track using your outdoor stride calibration and watch height fallback. - Indoor Track is now separate from outdoor Track with GPS off, a Manual or Auto lap counting option, selectable track size (160m to 400m), a live Laps readout and data field, and cadence backup until your first manual lap. - You can also calibrate Treadmill distance or edit your final run distance before saving on any run type.",
         "categories": [
           {
             "id": "activity"
           }
         ],
         "icon": {
-          "id": "670946ee-935d-4087-9e8a-3c5143a44962",
-          "fileId": "47ac9c8b-15fd-4b54-9c8f-c7551e78723f--C50AB15D9FDC197B-0.2.4-icon.png",
-          "publicUrl": "https://d1ae59zjveti90.cloudfront.net/47ac9c8b-15fd-4b54-9c8f-c7551e78723f--C50AB15D9FDC197B-0.2.4-icon.png",
-          "fileName": "C50AB15D9FDC197B-0.2.4-icon.png",
+          "id": "6be1b231-e691-4efa-aad4-387805391e1a",
+          "fileId": "47ac9c8b-15fd-4b54-9c8f-c7551e78723f--C50AB15D9FDC197B-0.2.6-icon.png",
+          "publicUrl": "https://d1ae59zjveti90.cloudfront.net/47ac9c8b-15fd-4b54-9c8f-c7551e78723f--C50AB15D9FDC197B-0.2.6-icon.png",
+          "fileName": "C50AB15D9FDC197B-0.2.6-icon.png",
           "mimeType": "image/png"
         },
-        "sizeBytes": 477472,
-        "uappSizeBytes": 477472
+        "sizeBytes": 484664,
+        "uappSizeBytes": 484664
       },
       "developer": {
         "id": "530da7ae-d5e9-4a06-acb8-9aa3f1e08117",
@@ -400,7 +660,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 0,
+      "downloadsCount": 1,
       "lastVersion": {
         "id": "a485f87c-bc9d-40fa-b02c-0a226d215451",
         "version": "1.0.0",
@@ -495,7 +755,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 1,
+      "downloadsCount": 2,
       "lastVersion": {
         "id": "61adfe3e-ae57-414e-bfdd-8402c4003de6",
         "version": "1.0.0",
@@ -657,7 +917,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 0,
+      "downloadsCount": 1,
       "lastVersion": {
         "id": "68d11c7d-af90-49f0-9931-a5705854beea",
         "version": "1.0.0",
@@ -718,7 +978,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 3,
+      "downloadsCount": 5,
       "lastVersion": {
         "id": "12b459a8-0c2b-43b3-a76c-4fd4d077b100",
         "version": "1.0.0",
@@ -859,7 +1119,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 4,
+      "downloadsCount": 5,
       "lastVersion": {
         "id": "a811dcb7-edf5-431b-a4ef-362cd39b53f7",
         "version": "1.0.0",
@@ -1250,7 +1510,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 2,
+      "downloadsCount": 3,
       "lastVersion": {
         "id": "a1494a1f-3653-457f-9c17-51ee7dfe9d8f",
         "version": "1.1.0",
@@ -1427,7 +1687,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 3,
+      "downloadsCount": 4,
       "lastVersion": {
         "id": "0b924f34-31c8-4c5e-a1d8-ab378b4dd8f7",
         "version": "1.0.0",
@@ -1655,7 +1915,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 6,
+      "downloadsCount": 7,
       "lastVersion": {
         "id": "f9416046-ef19-40ce-8abe-4069121f9b88",
         "version": "1.0.0",
@@ -1951,7 +2211,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 2,
+      "downloadsCount": 3,
       "lastVersion": {
         "id": "982a78c1-86c8-4be9-8f81-18a78ca182ff",
         "version": "1.0.2",
@@ -2006,7 +2266,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 26,
+      "downloadsCount": 27,
       "lastVersion": {
         "id": "624d4c5c-3d9d-4aa7-948c-62afcea2462c",
         "version": "0.12.0",
@@ -2070,7 +2330,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 6,
-      "downloadsCount": 49,
+      "downloadsCount": 53,
       "lastVersion": {
         "id": "4dbb70ef-6485-4138-8782-108420863201",
         "version": "1.1.4",
@@ -2171,7 +2431,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 12,
+      "downloadsCount": 13,
       "lastVersion": {
         "id": "b99aae59-abe8-4e6c-b630-dae91d22e271",
         "version": "1.0.0",
@@ -2208,7 +2468,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 1,
+      "downloadsCount": 2,
       "lastVersion": {
         "id": "daa75d61-b92e-4e31-91e5-6734a5501247",
         "version": "1.0.0",
@@ -2768,7 +3028,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 5,
+      "downloadsCount": 6,
       "lastVersion": {
         "id": "a16eac4b-3a8e-454d-a900-e1a8bb072226",
         "version": "0.3.7",
@@ -2814,7 +3074,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 8,
+      "downloadsCount": 9,
       "lastVersion": {
         "id": "54600e29-f1cd-4b04-a5f3-fff845b29594",
         "version": "2.3.5",
@@ -3037,7 +3297,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 20,
+      "downloadsCount": 21,
       "lastVersion": {
         "id": "c9a485f0-c68c-4bf8-9f85-4aef3e792f1a",
         "version": "1.0.0",
@@ -3150,7 +3410,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 2,
-      "downloadsCount": 9,
+      "downloadsCount": 10,
       "lastVersion": {
         "id": "f12e65ec-edbb-4fbe-8fa1-c58508d5af77",
         "version": "1.0.2",
@@ -3306,7 +3566,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 50,
+      "downloadsCount": 52,
       "lastVersion": {
         "id": "7849dd67-b38f-4c94-9b8c-d8db2a14d84e",
         "version": "1.0.1",
@@ -3562,7 +3822,7 @@
       "status": "published",
       "ratingAvg": 3.8,
       "reviewsCount": 5,
-      "downloadsCount": 77,
+      "downloadsCount": 78,
       "lastVersion": {
         "id": "82ab64a7-db9f-4783-b6f7-b478a2836427",
         "version": "1.1.0",
@@ -3617,7 +3877,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 6,
+      "downloadsCount": 7,
       "lastVersion": {
         "id": "12ccb3b9-1aa4-4364-af88-08fe61b303c2",
         "version": "1.0.0",
@@ -3850,7 +4110,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 1,
+      "downloadsCount": 2,
       "lastVersion": {
         "id": "9af0c2a5-ef52-4fda-be00-a330a2e666a1",
         "version": "1.0.0",
@@ -3988,7 +4248,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 8,
+      "downloadsCount": 9,
       "lastVersion": {
         "id": "8867f56e-8769-4805-a35f-577b6aff231f",
         "version": "1.0.0",
@@ -4034,7 +4294,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 15,
+      "downloadsCount": 16,
       "lastVersion": {
         "id": "b82ce78a-8224-4034-aa8c-9c00b45f7d55",
         "version": "1.1.0",
@@ -4077,7 +4337,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 34,
+      "downloadsCount": 36,
       "lastVersion": {
         "id": "70f946a3-75d9-4d94-b81f-9a7d4fc620a9",
         "version": "0.2.1",
@@ -4417,7 +4677,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 38,
+      "downloadsCount": 39,
       "lastVersion": {
         "id": "88500fb9-f55f-442c-90b6-72610e461b39",
         "version": "0.6.1",
@@ -4588,7 +4848,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 14,
+      "downloadsCount": 16,
       "lastVersion": {
         "id": "a3a4ca6d-1483-418d-9cfb-22f13e53cc01",
         "version": "1.2.0",
@@ -4637,7 +4897,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 43,
+      "downloadsCount": 44,
       "lastVersion": {
         "id": "c1e4a6b0-09ee-4ff7-8869-e48ea256159a",
         "version": "1.0.0",
@@ -4824,7 +5084,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 17,
+      "downloadsCount": 18,
       "lastVersion": {
         "id": "f3ee4eec-7aa5-47d5-baa9-c1173530ab61",
         "version": "0.1.1",
@@ -4925,7 +5185,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 19,
+      "downloadsCount": 20,
       "lastVersion": {
         "id": "bceb5200-f5de-4d3f-81f4-c3904839984b",
         "version": "1.3.0",
@@ -5103,7 +5363,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 3,
-      "downloadsCount": 39,
+      "downloadsCount": 40,
       "lastVersion": {
         "id": "0bec169b-fd33-4f0d-b341-9001f4cf060b",
         "version": "2.3.0",
@@ -5262,7 +5522,7 @@
       "status": "published",
       "ratingAvg": 4.75,
       "reviewsCount": 4,
-      "downloadsCount": 52,
+      "downloadsCount": 53,
       "lastVersion": {
         "id": "eadb9bde-e077-4afa-80d7-4f4113bfcd48",
         "version": "1.0.1",
@@ -5390,7 +5650,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 29,
+      "downloadsCount": 30,
       "lastVersion": {
         "id": "c3f22900-bac7-4699-a03d-49bb0dbfcaba",
         "version": "1.1.1",
@@ -5448,7 +5708,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 54,
+      "downloadsCount": 55,
       "lastVersion": {
         "id": "110adc41-2c88-4d7d-9ac1-8180f8c577bb",
         "version": "1.0.0",
@@ -5607,7 +5867,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 68,
+      "downloadsCount": 69,
       "lastVersion": {
         "id": "b660d63a-a0b5-40d0-8f92-6c37482a617c",
         "version": "1.1.4",
@@ -5802,7 +6062,7 @@
       "status": "published",
       "ratingAvg": 3,
       "reviewsCount": 1,
-      "downloadsCount": 29,
+      "downloadsCount": 30,
       "lastVersion": {
         "id": "4ef5af1b-9bca-42f2-8a9e-0020a42a3ee1",
         "version": "1.2.0",
@@ -5949,7 +6209,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 34,
+      "downloadsCount": 35,
       "lastVersion": {
         "id": "4e79a257-863a-434e-9eba-f6b95c2a3046",
         "version": "1.1.0",
@@ -6096,7 +6356,7 @@
       "status": "published",
       "ratingAvg": 4.67,
       "reviewsCount": 6,
-      "downloadsCount": 52,
+      "downloadsCount": 53,
       "lastVersion": {
         "id": "1710fb30-b917-405b-84fc-dad34ef4698e",
         "version": "1.3.0",
@@ -6376,7 +6636,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 5,
-      "downloadsCount": 54,
+      "downloadsCount": 57,
       "lastVersion": {
         "id": "cf4a8744-8208-48da-8353-15ed0e524200",
         "version": "0.3.0",
@@ -6541,7 +6801,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 30,
+      "downloadsCount": 31,
       "lastVersion": {
         "id": "8f47eb9f-fec1-49af-841a-9fec5a789f8d",
         "version": "0.1.3",
@@ -6824,7 +7084,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 30,
+      "downloadsCount": 31,
       "lastVersion": {
         "id": "eadd0c08-ea8c-4512-8cb5-d92317e83d52",
         "version": "1.0.0",
@@ -7004,7 +7264,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 28,
+      "downloadsCount": 29,
       "lastVersion": {
         "id": "3ceeea1b-c1a4-4940-8b98-b92dde70ae5a",
         "version": "1.0.1",
@@ -7432,7 +7692,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 46,
+      "downloadsCount": 47,
       "lastVersion": {
         "id": "4c080194-fe82-4b07-91c3-fe6fe674a09b",
         "version": "1.0.2",
@@ -7496,7 +7756,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 37,
+      "downloadsCount": 39,
       "lastVersion": {
         "id": "4bf5250f-eec9-494a-af34-8e2e26f9199d",
         "version": "1.0.0",
@@ -7562,7 +7822,7 @@
       "status": "published",
       "ratingAvg": 4,
       "reviewsCount": 1,
-      "downloadsCount": 37,
+      "downloadsCount": 38,
       "lastVersion": {
         "id": "32acdf20-8954-429b-ac57-ff08aa148a64",
         "version": "1.0.0",
@@ -7660,7 +7920,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 20,
+      "downloadsCount": 21,
       "lastVersion": {
         "id": "27711732-5cc1-4aba-9cbe-796536cfbea4",
         "version": "1.3.0",
@@ -7758,7 +8018,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 4,
-      "downloadsCount": 79,
+      "downloadsCount": 80,
       "lastVersion": {
         "id": "2b64be35-7b1f-417b-a6e0-a13f5c47a98b",
         "version": "1.2.0",
@@ -8036,7 +8296,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 71,
+      "downloadsCount": 72,
       "lastVersion": {
         "id": "6563cfa3-7e4e-4d2a-83e3-8e172f91f722",
         "version": "1.0.3",
@@ -8235,7 +8495,7 @@
       "status": "published",
       "ratingAvg": 4.82,
       "reviewsCount": 11,
-      "downloadsCount": 275,
+      "downloadsCount": 277,
       "lastVersion": {
         "id": "14163680-0d34-43bd-80a9-6bf15cf7f1fe",
         "version": "0.5.0",
@@ -8333,7 +8593,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 2,
-      "downloadsCount": 54,
+      "downloadsCount": 55,
       "lastVersion": {
         "id": "44d17ea0-841a-4a19-a163-180048038075",
         "version": "0.3.0",
@@ -8526,7 +8786,7 @@
       "status": "published",
       "ratingAvg": 4,
       "reviewsCount": 2,
-      "downloadsCount": 91,
+      "downloadsCount": 92,
       "lastVersion": {
         "id": "cab5f84f-63e2-4223-b371-68ee48491a35",
         "version": "1.0.1",
@@ -8880,7 +9140,7 @@
       "status": "published",
       "ratingAvg": 4,
       "reviewsCount": 1,
-      "downloadsCount": 49,
+      "downloadsCount": 50,
       "lastVersion": {
         "id": "585fc1d6-3962-4666-a5d6-1f1b100b9395",
         "version": "1.0.2",
@@ -9125,7 +9385,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 88,
+      "downloadsCount": 90,
       "lastVersion": {
         "id": "e9c00941-1c0b-4038-9b93-cc3266526358",
         "version": "1.0.1",
@@ -9174,7 +9434,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 37,
+      "downloadsCount": 38,
       "lastVersion": {
         "id": "01c94548-65c2-4924-bd78-dc1cbce2564b",
         "version": "1.0.1",
@@ -9468,7 +9728,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 35,
+      "downloadsCount": 36,
       "lastVersion": {
         "id": "5dc37c76-c0ea-49d5-b5ad-6380987c10a2",
         "version": "1.0.2",
@@ -9710,7 +9970,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 27,
+      "downloadsCount": 28,
       "lastVersion": {
         "id": "9f13c52e-8c6a-44b9-8079-7d06214e1b48",
         "version": "1.0.0",
@@ -9808,7 +10068,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 2,
-      "downloadsCount": 67,
+      "downloadsCount": 68,
       "lastVersion": {
         "id": "e8703ef7-6c17-4fc7-b637-8ed3e476b16c",
         "version": "1.0.1",
@@ -10598,7 +10858,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 20,
+      "downloadsCount": 21,
       "lastVersion": {
         "id": "ed196154-f7ab-4f58-a261-920f5e969180",
         "version": "1.0.0",
@@ -11473,7 +11733,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 72,
+      "downloadsCount": 73,
       "lastVersion": {
         "id": "b9b75e6e-b5fd-49ad-b57f-6edd5888c8c0",
         "version": "1.1.1",
@@ -11653,7 +11913,7 @@
       "status": "published",
       "ratingAvg": 4.92,
       "reviewsCount": 12,
-      "downloadsCount": 182,
+      "downloadsCount": 184,
       "lastVersion": {
         "id": "e5a7f233-de9f-4ef2-b3b7-3585bda89b12",
         "version": "0.5.0",
@@ -11891,7 +12151,7 @@
       "status": "published",
       "ratingAvg": 4.75,
       "reviewsCount": 4,
-      "downloadsCount": 75,
+      "downloadsCount": 76,
       "lastVersion": {
         "id": "ee6e1d2a-7d7c-4b14-a3df-ccfe29a10e03",
         "version": "1.2.0",
@@ -12486,7 +12746,7 @@
       "status": "published",
       "ratingAvg": 4.5,
       "reviewsCount": 2,
-      "downloadsCount": 120,
+      "downloadsCount": 121,
       "lastVersion": {
         "id": "6de3d387-c7ac-4057-90d0-157e93c610d5",
         "version": "0.4.2",
@@ -12648,7 +12908,7 @@
       "status": "published",
       "ratingAvg": 4.6,
       "reviewsCount": 5,
-      "downloadsCount": 140,
+      "downloadsCount": 141,
       "lastVersion": {
         "id": "1971cbc9-6424-4852-ad3e-38cb0f2641f3",
         "version": "0.4.1",
@@ -12856,7 +13116,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 104,
+      "downloadsCount": 105,
       "lastVersion": {
         "id": "45b0aa8d-26c9-4603-bf31-d918746a1cb0",
         "version": "0.1.2",
@@ -13087,7 +13347,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 2,
-      "downloadsCount": 74,
+      "downloadsCount": 75,
       "lastVersion": {
         "id": "03770d6c-53fe-4194-83f0-5e5f023b8a85",
         "version": "0.20.0",
@@ -13163,7 +13423,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 5,
-      "downloadsCount": 83,
+      "downloadsCount": 84,
       "lastVersion": {
         "id": "2ba40838-dab0-43a1-8161-5943314c41a2",
         "version": "0.1.5",
@@ -13487,7 +13747,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 6,
-      "downloadsCount": 54,
+      "downloadsCount": 55,
       "lastVersion": {
         "id": "4d5db9d4-8b86-49d4-8485-59aa8059ceb5",
         "version": "0.0.2",
@@ -13832,7 +14092,7 @@
       "status": "published",
       "ratingAvg": 4.33,
       "reviewsCount": 6,
-      "downloadsCount": 75,
+      "downloadsCount": 76,
       "lastVersion": {
         "id": "31be263a-a863-40d5-8122-0a62798cb5fb",
         "version": "0.1.2",
@@ -13935,7 +14195,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 7,
-      "downloadsCount": 115,
+      "downloadsCount": 116,
       "lastVersion": {
         "id": "6711700f-61a8-46de-acdf-0f388102b1eb",
         "version": "0.12.1",
@@ -14014,7 +14274,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 100,
+      "downloadsCount": 101,
       "lastVersion": {
         "id": "90036c48-157a-457b-8d0f-03af148b4f64",
         "version": "1.0.2",
