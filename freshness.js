@@ -6,11 +6,11 @@ export function freshness(retrieved, state, now = Date.now()) {
   if (!Number.isFinite(age)) return {tone:'amber', label:'Update time unavailable'}
   if (age >= 24 * hour) return {tone:'red', label:'Catalog may be outdated'}
   if (state === 'paused') return {tone:'amber', label:'Updates temporarily paused'}
-  if (age >= 2 * hour) return {tone:'amber', label:'Catalog update delayed'}
+  if (age >= 6 * hour) return {tone:'amber', label:'Catalog update delayed'}
   const minutes = Math.floor(age / minute)
   const relative = minutes < 1 ? 'just now' : minutes < 60
     ? minutes + (minutes === 1 ? ' minute ago' : ' minutes ago')
-    : '1 hour ago'
+    : minutes < 120 ? '1 hour ago' : Math.floor(minutes / 60) + ' hours ago'
   return {tone:'green', label:'Updated ' + relative}
 }
 

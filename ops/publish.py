@@ -1,7 +1,10 @@
 """Create an allowlisted Pages directory. No configs, backend or test files."""
 import argparse
+import os
 import shutil
+import xml.etree.ElementTree as ET
 from pathlib import Path
+from urllib.parse import urlencode
 
 from .catalog import preview_files, require, validate
 
@@ -14,6 +17,21 @@ STATIC = (
     "assets/fonts/ibm-plex-sans-latin-400-normal.woff2 assets/fonts/ibm-plex-sans-latin-500-normal.woff2 "
     "assets/fonts/ibm-plex-sans-latin-600-normal.woff2"
 ).split()
+
+
+def write_sitemap(destination, rows):
+    owner, repo = os.getenv("GITHUB_REPOSITORY", "jpbot0/una-watch-store").split("/")
+    host = owner.lower() + ".github.io"
+    base = f"https://{host}/"
+    if repo.lower() != host:
+        base += repo + "/"
+    root = ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
+    ET.SubElement(ET.SubElement(root, "url"), "loc").text = base
+    for app_id in sorted(row["id"] for row in rows):
+        url = ET.SubElement(root, "url")
+        ET.SubElement(url, "loc").text = base + "?" + urlencode({"app": app_id})
+    ET.indent(root)
+    ET.ElementTree(root).write(destination / "sitemap.xml", encoding="utf-8", xml_declaration=True)
 
 
 def build(data, destination):
@@ -31,6 +49,7 @@ def build(data, destination):
             (target / name).parent.mkdir(exist_ok=True, parents=True)
             shutil.copyfile(path, target / name)
     validate(destination / "data")
+    write_sitemap(destination, snapshot["data"])
     return len(snapshot["data"])
 
 

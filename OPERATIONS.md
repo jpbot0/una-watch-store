@@ -143,7 +143,12 @@ The updater validates every page, checks record totals and unique IDs, and check
 image integrity. Partial syncs preserve the previous listings. The public
 `data/status.json` contains `lastSuccessfulSync`, `lastAttempt` and `state`
 (`ok`, `paused` or `delayed`). A successful check advances the retrieval time even
-when no listing changed. The browser warns after two hours and again at 24 hours.
+when no listing changed. The browser warns after six hours and again at 24 hours. Paused updates appear immediately.
+
+Each Pages build writes `sitemap.xml` at the site root with the homepage and one
+`?app=<id>` URL per validated listing. The publisher derives the Pages address
+from `GITHUB_REPOSITORY`, defaulting to `jpbot0/una-watch-store` locally.
+The sitemap is generated in the public output and stays out of `catalog-data`.
 
 If authorization fails and renewal cannot complete, scheduled API calls pause.
 Run the local helper again, replace both configured UNA credentials with a matching pair,
