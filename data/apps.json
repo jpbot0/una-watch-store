@@ -1,5 +1,5 @@
 {
-  "retrieved": "2027-01-01T17:49:24.954582+00:00",
+  "retrieved": "2027-01-02T00:11:57.591404+00:00",
   "data": [
     {
       "id": "C5C6E0A89E8388C5",
@@ -8,7 +8,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 0,
+      "downloadsCount": 1,
       "lastVersion": {
         "id": "454c377a-20c7-4251-8faf-3c1d93870852",
         "version": "1.0.1",
@@ -118,7 +118,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 19,
+      "downloadsCount": 22,
       "lastVersion": {
         "id": "0764525b-05d7-4e66-9ff0-60e77f1c8d6f",
         "version": "1.0.0",
@@ -268,7 +268,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 4,
+      "downloadsCount": 7,
       "lastVersion": {
         "id": "e9521838-1996-4907-aeaa-11eac9f05f86",
         "version": "1.0.0",
@@ -514,9 +514,9 @@
       "name": "VFD",
       "description": "A vacuum fluorescent display. The time stands in fourteen-segment figures and the date in a line of dot-matrix characters, with every segment and dot showing grey while it is dark, as unlit phosphor does. Under them are two rows of blocks: the battery, which turns red at 20% or less, and the day's steps, which fill toward the watch's step goal. CHARGE lights while the watch charges. When the face opens the display flickers on from dark, and on a new minute the figures that change go dark for a moment. Four colours (blue-green, amber, blue, white) and the animations are set in the companion app; the time follows the watch's 12 or 24 hour setting.\n\nLearn more at plumpbug.dev\n",
       "status": "published",
-      "ratingAvg": 0,
-      "reviewsCount": 0,
-      "downloadsCount": 15,
+      "ratingAvg": 4,
+      "reviewsCount": 1,
+      "downloadsCount": 16,
       "lastVersion": {
         "id": "6d6a8002-91db-4e5e-988b-808846af70a2",
         "version": "1.0.0",
@@ -562,7 +562,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 1,
+      "downloadsCount": 2,
       "lastVersion": {
         "id": "eeca1f05-01c0-4b54-94bf-f036c1a8cde9",
         "version": "1.0.0",
@@ -978,7 +978,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 6,
+      "downloadsCount": 7,
       "lastVersion": {
         "id": "12b459a8-0c2b-43b3-a76c-4fd4d077b100",
         "version": "1.0.0",
@@ -1070,7 +1070,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 2,
+      "downloadsCount": 3,
       "lastVersion": {
         "id": "b84fd076-8e8b-4faa-b96a-9d076c495f2e",
         "version": "0.2.5",
@@ -1882,7 +1882,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 1,
+      "downloadsCount": 2,
       "lastVersion": {
         "id": "ce3d05ac-d985-4a81-aeb0-8c6271f28b79",
         "version": "1.0.0",
@@ -3923,7 +3923,7 @@
       "status": "published",
       "ratingAvg": 4,
       "reviewsCount": 1,
-      "downloadsCount": 34,
+      "downloadsCount": 35,
       "lastVersion": {
         "id": "52c643fd-d4b1-45ee-bfe0-92860db0d908",
         "version": "1.0.2",
@@ -4677,7 +4677,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 39,
+      "downloadsCount": 40,
       "lastVersion": {
         "id": "88500fb9-f55f-442c-90b6-72610e461b39",
         "version": "0.6.1",
@@ -5185,7 +5185,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 20,
+      "downloadsCount": 21,
       "lastVersion": {
         "id": "bceb5200-f5de-4d3f-81f4-c3904839984b",
         "version": "1.3.0",
@@ -7789,7 +7789,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 22,
+      "downloadsCount": 23,
       "lastVersion": {
         "id": "55d3df17-a63c-4626-a012-35eb394f19d0",
         "version": "1.0.0",
@@ -9048,7 +9048,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 23,
+      "downloadsCount": 24,
       "lastVersion": {
         "id": "7b261177-c7ad-4d16-a73e-d8668a128ad1",
         "version": "1.0.1",
@@ -9726,8 +9726,8 @@
       "name": "Where Am I",
       "description": "Your position from the watch's GPS, in the format you need. Where Am I shows where you stand in decimal degrees, degrees-minutes-seconds, UTM, MGRS or Plus Code (press a button to switch), with the GPS accuracy and your altitude. Show a QR code and scan it with your phone to open the spot in Google Maps, or to send it to someone. Save up to 5 positions with the date, time and altitude, and look at them again in any format. Handy for hiking, geocaching, fishing spots or just telling a friend where you are. GPS and barometer are on only while the app is on screen. Metric or imperial units from the watch, 8 languages.",
       "status": "published",
-      "ratingAvg": 5,
-      "reviewsCount": 1,
+      "ratingAvg": 4.5,
+      "reviewsCount": 2,
       "downloadsCount": 37,
       "lastVersion": {
         "id": "5dc37c76-c0ea-49d5-b5ad-6380987c10a2",
@@ -10067,7 +10067,7 @@
       "description": "Know how long your watch battery will last. Battery Insight runs quietly in the background, notes the battery level every 15 minutes and estimates the time left from how fast the battery has been draining over the last days. The main screen shows the level on a ring around the display, the estimated time left in large numbers, your average use per day and the time since the last charge. While charging it shows an estimate of the time to full. Use the buttons to browse a 7-day chart of the battery level hour by hour, your last charges, and your longest run between two charges compared with the current one. A low battery alert lights up the screen and taps your wrist once at the level you choose (20% by default, or off). The estimate improves as the app learns your use and is only a guide. Everything stays on the watch. 8 languages.",
       "status": "published",
       "ratingAvg": 5,
-      "reviewsCount": 2,
+      "reviewsCount": 3,
       "downloadsCount": 68,
       "lastVersion": {
         "id": "e8703ef7-6c17-4fc7-b637-8ed3e476b16c",
@@ -12298,7 +12298,7 @@
       "status": "published",
       "ratingAvg": 4.67,
       "reviewsCount": 3,
-      "downloadsCount": 105,
+      "downloadsCount": 106,
       "lastVersion": {
         "id": "42da3cc0-9929-4c12-b146-ac0cd83bc864",
         "version": "1.2.0",
@@ -12713,7 +12713,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 18,
+      "downloadsCount": 19,
       "lastVersion": {
         "id": "f11b945c-be2c-417a-8e6d-5abe0f7f438e",
         "version": "0.3.3",
@@ -13070,7 +13070,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 85,
+      "downloadsCount": 86,
       "lastVersion": {
         "id": "fa0d3719-5393-49f6-beac-17459d47912a",
         "version": "1.1.0",
@@ -14125,7 +14125,7 @@
       "status": "published",
       "ratingAvg": 4,
       "reviewsCount": 3,
-      "downloadsCount": 72,
+      "downloadsCount": 74,
       "lastVersion": {
         "id": "b138d24c-869d-430d-8ed9-e0b7ef3ab679",
         "version": "0.1.1",
@@ -14158,7 +14158,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 8,
-      "downloadsCount": 253,
+      "downloadsCount": 254,
       "lastVersion": {
         "id": "52efc609-25d7-4eb3-8a33-8acf6e9d1f88",
         "version": "1.0.0",
