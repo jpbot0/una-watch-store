@@ -1,5 +1,5 @@
 {
-  "retrieved": "2027-01-02T00:11:57.591404+00:00",
+  "retrieved": "2027-01-02T07:08:33.373545+00:00",
   "data": [
     {
       "id": "C5C6E0A89E8388C5",
@@ -118,7 +118,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 22,
+      "downloadsCount": 24,
       "lastVersion": {
         "id": "0764525b-05d7-4e66-9ff0-60e77f1c8d6f",
         "version": "1.0.0",
@@ -518,23 +518,23 @@
       "reviewsCount": 1,
       "downloadsCount": 16,
       "lastVersion": {
-        "id": "6d6a8002-91db-4e5e-988b-808846af70a2",
-        "version": "1.0.0",
-        "description": "",
+        "id": "a73935b3-c916-4c45-965c-46c3bcfbaea6",
+        "version": "1.1.0",
+        "description": "A new setting, Unlit segments, for how much the dark segments of the time and the dots of the date show: bright (as before), faint or off. Faint is now the default, so the time is easier to read.",
         "categories": [
           {
             "id": "clockface"
           }
         ],
         "icon": {
-          "id": "6bed6424-61a1-413f-836b-066100e457d7",
-          "fileId": "b49e6b67-60b2-4d6a-ad01-337fc19249b4--C1CA8D43D6F7806C-1.0.0-icon.png",
-          "publicUrl": "https://d1ae59zjveti90.cloudfront.net/b49e6b67-60b2-4d6a-ad01-337fc19249b4--C1CA8D43D6F7806C-1.0.0-icon.png",
-          "fileName": "C1CA8D43D6F7806C-1.0.0-icon.png",
+          "id": "c16ffeb6-6015-466e-8474-1be4063997ed",
+          "fileId": "b49e6b67-60b2-4d6a-ad01-337fc19249b4--C1CA8D43D6F7806C-1.1.0-icon.png",
+          "publicUrl": "https://d1ae59zjveti90.cloudfront.net/b49e6b67-60b2-4d6a-ad01-337fc19249b4--C1CA8D43D6F7806C-1.1.0-icon.png",
+          "fileName": "C1CA8D43D6F7806C-1.1.0-icon.png",
           "mimeType": "image/png"
         },
-        "sizeBytes": 183424,
-        "uappSizeBytes": 183424
+        "sizeBytes": 183660,
+        "uappSizeBytes": 183660
       },
       "developer": {
         "id": "4c90b907-aa11-4f34-8e16-2bafb97a41e5",
@@ -562,7 +562,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 2,
+      "downloadsCount": 3,
       "lastVersion": {
         "id": "eeca1f05-01c0-4b54-94bf-f036c1a8cde9",
         "version": "1.0.0",
@@ -1021,7 +1021,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 0,
+      "downloadsCount": 1,
       "lastVersion": {
         "id": "09eb672b-6664-44a1-824d-ce67c70515a2",
         "version": "1.0.0",
@@ -1070,7 +1070,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 3,
+      "downloadsCount": 4,
       "lastVersion": {
         "id": "b84fd076-8e8b-4faa-b96a-9d076c495f2e",
         "version": "0.2.5",
@@ -2266,7 +2266,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 29,
+      "downloadsCount": 30,
       "lastVersion": {
         "id": "624d4c5c-3d9d-4aa7-948c-62afcea2462c",
         "version": "0.12.0",
@@ -2330,7 +2330,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 6,
-      "downloadsCount": 57,
+      "downloadsCount": 59,
       "lastVersion": {
         "id": "4dbb70ef-6485-4138-8782-108420863201",
         "version": "1.1.4",
@@ -2927,7 +2927,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 17,
+      "downloadsCount": 18,
       "lastVersion": {
         "id": "581d11bf-f94f-46e5-81d4-3d6603e44ce5",
         "version": "1.0.3",
@@ -3923,7 +3923,7 @@
       "status": "published",
       "ratingAvg": 4,
       "reviewsCount": 1,
-      "downloadsCount": 35,
+      "downloadsCount": 36,
       "lastVersion": {
         "id": "52c643fd-d4b1-45ee-bfe0-92860db0d908",
         "version": "1.0.2",
@@ -4337,7 +4337,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 36,
+      "downloadsCount": 37,
       "lastVersion": {
         "id": "70f946a3-75d9-4d94-b81f-9a7d4fc620a9",
         "version": "0.2.1",
@@ -4438,7 +4438,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 2,
-      "downloadsCount": 91,
+      "downloadsCount": 92,
       "lastVersion": {
         "id": "a836feda-be0e-4504-9045-b6d0f0cc60da",
         "version": "0.2.0",
@@ -8296,7 +8296,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 72,
+      "downloadsCount": 74,
       "lastVersion": {
         "id": "6563cfa3-7e4e-4d2a-83e3-8e172f91f722",
         "version": "1.0.3",
@@ -8593,7 +8593,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 2,
-      "downloadsCount": 55,
+      "downloadsCount": 56,
       "lastVersion": {
         "id": "44d17ea0-841a-4a19-a163-180048038075",
         "version": "0.3.0",
@@ -9383,8 +9383,8 @@
       "name": "Dashboard",
       "description": "A clean, data-rich watch face: your day at a glance. - Big, crisp digits in a typeface drawn pixel by pixel for this display. - Three activity rings: steps, floors and active minutes toward the daily goals set on your watch. When you reach a goal, the ring closes and its icon lights up. - Heart rate, read once every 10 minutes while the face is on screen (you can turn it off in the phone app to save battery). It is just a reference number, not a medical measurement. - Air pressure from the watch's barometer, with an arrow for the last 3 hours: rising, steady or falling. - Battery level with a thin arc along the top edge (red when low) and the date in your language. - Five color themes: Multi, Cyan, Amber, Green and Mono. - Follows your watch: 12 or 24 hours, metric or imperial (hPa or inHg). - Date in 8 languages: English, Spanish, German, French, Italian, Dutch, Polish and Portuguese.",
       "status": "published",
-      "ratingAvg": 0,
-      "reviewsCount": 0,
+      "ratingAvg": 5,
+      "reviewsCount": 1,
       "downloadsCount": 90,
       "lastVersion": {
         "id": "e9c00941-1c0b-4038-9b93-cc3266526358",
@@ -11853,7 +11853,7 @@
       "name": "Barometer",
       "description": "Air pressure and where it is heading. The watch reads the pressure sensor every 15 minutes, keeps 48 hours of history and shows the change over the last 3, 6 and 12 hours with a plain status: Stable, Improving, Worsening or Storm risk. A fast drop (3, 4 or 6 hPa in 3 hours, your choice) lights the screen and vibrates even when the app is closed. Chart of the last 6, 12, 24 or 48 hours with its high and low, measure on demand, hPa, inHg or mmHg. Sudden jumps from climbing or descending are treated as altitude changes, not weather. Shows absolute (station) pressure; a trend rule, not a forecast. 8 languages.",
       "status": "published",
-      "ratingAvg": 3.5,
+      "ratingAvg": 4,
       "reviewsCount": 4,
       "downloadsCount": 66,
       "lastVersion": {
@@ -14125,7 +14125,7 @@
       "status": "published",
       "ratingAvg": 4,
       "reviewsCount": 3,
-      "downloadsCount": 74,
+      "downloadsCount": 75,
       "lastVersion": {
         "id": "b138d24c-869d-430d-8ed9-e0b7ef3ab679",
         "version": "0.1.1",
@@ -14195,7 +14195,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 7,
-      "downloadsCount": 116,
+      "downloadsCount": 117,
       "lastVersion": {
         "id": "6711700f-61a8-46de-acdf-0f388102b1eb",
         "version": "0.12.1",
