@@ -1,5 +1,5 @@
 {
-  "retrieved": "2027-01-02T07:08:33.373545+00:00",
+  "retrieved": "2027-01-02T14:54:13.337223+00:00",
   "data": [
     {
       "id": "C5C6E0A89E8388C5",
@@ -118,7 +118,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 24,
+      "downloadsCount": 26,
       "lastVersion": {
         "id": "0764525b-05d7-4e66-9ff0-60e77f1c8d6f",
         "version": "1.0.0",
@@ -516,7 +516,7 @@
       "status": "published",
       "ratingAvg": 4,
       "reviewsCount": 1,
-      "downloadsCount": 16,
+      "downloadsCount": 17,
       "lastVersion": {
         "id": "a73935b3-c916-4c45-965c-46c3bcfbaea6",
         "version": "1.1.0",
@@ -608,7 +608,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 5,
+      "downloadsCount": 6,
       "lastVersion": {
         "id": "9d332f1e-cb08-4038-8337-5a2b131c9c2b",
         "version": "0.2.6",
@@ -660,7 +660,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 1,
+      "downloadsCount": 2,
       "lastVersion": {
         "id": "a485f87c-bc9d-40fa-b02c-0a226d215451",
         "version": "1.0.0",
@@ -2330,7 +2330,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 6,
-      "downloadsCount": 59,
+      "downloadsCount": 60,
       "lastVersion": {
         "id": "4dbb70ef-6485-4138-8782-108420863201",
         "version": "1.1.4",
@@ -3612,7 +3612,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 16,
+      "downloadsCount": 17,
       "lastVersion": {
         "id": "dbeebdf4-c7d1-4912-99df-b83f41cecdcf",
         "version": "0.1.1",
@@ -6584,7 +6584,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 38,
+      "downloadsCount": 39,
       "lastVersion": {
         "id": "e7b88d1b-7e37-4e5c-8319-8e7182bced4a",
         "version": "0.1.4",
@@ -6850,7 +6850,7 @@
       "status": "published",
       "ratingAvg": 0,
       "reviewsCount": 0,
-      "downloadsCount": 10,
+      "downloadsCount": 11,
       "lastVersion": {
         "id": "9152e1f9-6bb9-4444-a9bc-398eacb092a9",
         "version": "0.2.0",
@@ -7051,7 +7051,7 @@
       "status": "published",
       "ratingAvg": 4,
       "reviewsCount": 1,
-      "downloadsCount": 18,
+      "downloadsCount": 19,
       "lastVersion": {
         "id": "fa973546-c89d-40bd-b53f-834c5feeab3e",
         "version": "1.1.0",
@@ -8455,7 +8455,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 2,
-      "downloadsCount": 149,
+      "downloadsCount": 150,
       "lastVersion": {
         "id": "635b2315-c0f5-47c3-b915-340e21e99938",
         "version": "0.3.0",
@@ -8786,7 +8786,7 @@
       "status": "published",
       "ratingAvg": 4,
       "reviewsCount": 2,
-      "downloadsCount": 93,
+      "downloadsCount": 94,
       "lastVersion": {
         "id": "cab5f84f-63e2-4223-b371-68ee48491a35",
         "version": "1.0.1",
@@ -10068,7 +10068,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 3,
-      "downloadsCount": 68,
+      "downloadsCount": 69,
       "lastVersion": {
         "id": "e8703ef7-6c17-4fc7-b637-8ed3e476b16c",
         "version": "1.0.1",
@@ -11541,7 +11541,7 @@
       "status": "published",
       "ratingAvg": 5,
       "reviewsCount": 1,
-      "downloadsCount": 45,
+      "downloadsCount": 46,
       "lastVersion": {
         "id": "63857476-99c3-475c-b9f0-d82034ef77a1",
         "version": "1.1.2",
